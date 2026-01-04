@@ -1,0 +1,49 @@
+Sprint Planning Meeting - January 4, 2026
+
+Alex (Team Lead): Good morning everyone. Let's get started with our sprint planning. We have a lot to cover today. The main focus is the new user dashboard feature and addressing the performance issues we've been seeing in production.
+
+Sarah (Frontend): Before we dive in, I want to bring up the API response times. Our users are experiencing 3-5 second delays on the dashboard. This is becoming critical.
+
+Mike (Backend): Yeah, I've noticed that too. The database queries need optimization. I think we should add caching for the user metrics endpoint. That should help significantly.
+
+Alex: Good point. Let's make that a priority. Mike, can you take ownership of the caching implementation?
+
+Mike: Sure, I can handle that. I'll need maybe 3-4 days to implement and test it properly.
+
+Sarah: Great. On the frontend side, we need to implement the new data visualization components. The design team sent over the mockups yesterday. I'll need someone to help with this - it's a lot of work.
+
+Emma (Frontend): I can jump in and help Sarah with the visualizations. We should probably split it - Sarah handles the charts and I'll do the tables and filters?
+
+Sarah: Perfect. That works. We should aim to have the first iteration done by end of next week.
+
+Alex: Sounds good. What about the mobile responsiveness? That was flagged in the last retro.
+
+Emma: Oh right. I can tackle that after the tables are done. Shouldn't take more than a day or two.
+
+Mike: One more thing - we still need to decide on the authentication approach for the API. Are we going with OAuth or JWT tokens?
+
+Alex: Let's go with JWT for now. It's simpler to implement and meets our current needs. We can always migrate later if needed.
+
+Sarah: Makes sense. Also, do we have test coverage requirements for this sprint?
+
+Alex: Yes, we should maintain at least 80% coverage. Everyone should write tests alongside their features.
+
+Mike: Got it. I'll make sure to include unit tests for the caching layer.
+
+Emma: What about the staging environment? It's been down since yesterday.
+
+Mike: Oh, I wasn't aware. That's blocking our testing. I'll check with DevOps about that right after this meeting.
+
+Alex: Please do. We can't afford delays there. Anything else?
+
+Sarah: Just a quick question - are we still planning to upgrade to React 19 this quarter?
+
+Alex: That's still under discussion. Let's table that for now and focus on the current sprint deliverables.
+
+Mike: One concern - if the database optimization takes longer than expected, it might delay the dashboard release.
+
+Alex: Let's monitor it closely. Mike, can you give us daily updates on progress?
+
+Mike: Sure, no problem.
+
+Alex: Alright, let's wrap up. Thanks everyone. Let's make this a productive sprint.
